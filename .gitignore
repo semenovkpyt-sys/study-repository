@@ -1,0 +1,20 @@
+# Секреты и локальные настройки
+.env
+.env.*
+!.env.example
+
+# Go
+bin/
+*.exe
+*.out
+*.test
+
+# Frontend
+node_modules/
+dist/
+
+# Логи и IDE
+*.log
+.idea/
+.vscode/
+.DS_Store
